@@ -1,0 +1,17 @@
+name = "meetingnotes-api"
+main = "src/index.ts"
+compatibility_date = "2024-12-30"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "meetingnotes-db"
+database_id = "8b046bc0-7ad3-4a17-99a6-0908d1254236"
+migrations_dir = "drizzle"
+
+[[r2_buckets]]
+binding = "AUDIO_BUCKET"
+bucket_name = "meetingnotes-audio"
+
+[vars]
+ENVIRONMENT = "development"
