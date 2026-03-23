@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Cloudflare Workers
+.dev.vars
+.wrangler/
+
+# Xcode
+xcuserdata/
+*.xcworkspace
+!*.xcodeproj/project.xcworkspace/
+
+# macOS
+.DS_Store
+
